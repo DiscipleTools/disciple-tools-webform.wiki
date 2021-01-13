@@ -5,7 +5,7 @@ This plugin is an expansion of the Disciple Tools system to add web lead forms t
 
 ## Video Walkthrough
 
-![video](https://img.youtube.com/vi/lBOwgrOSUkU/hqdefault.jpg)
+![video](https://img.youtube.com/vi/lBOwgrOSUkU/maxresdefault.jpg)
 
 ## Basic Configurations of the Plugin
 

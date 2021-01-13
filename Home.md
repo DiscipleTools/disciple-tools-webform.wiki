@@ -1,7 +1,8 @@
 [![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-webform.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-webform)
 
-# Disciple Tools Webform Integration
-This plugin is an expansion of the Disciple Tools system to add web lead forms to any website.
+# Disciple Tools - Webform 
+
+Add a lead form to any website and integrate those leads into the Disciple Tools system. Build custom lead forms through an admin interface, assign leads to dispatcher, and tag with sources. Special security design allows for forms to be served from one system and privately transferred to the Disciple Tools system.
 
 ## Video Walkthrough
 

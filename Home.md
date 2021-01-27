@@ -8,7 +8,7 @@ Add a lead form to any website and integrate those leads into the Disciple Tools
 
 ## Documentation 
 
-1. [How to Create a Form](1.-How-to-Create-a-Form)
+
 1. [How to Build a Simple Form](1.-How-to-Build-a-Simple-Form)
 1. [Advanced Form Features](3.-Advanced-Form-Features)
 1. [How to Change Styles](5.-How-to-Change-Styles)

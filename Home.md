@@ -4,6 +4,8 @@
 
 Add a lead form to any website and integrate those leads into the Disciple Tools system. Build custom lead forms through an admin interface, assign leads to dispatcher, and tag with sources. Special security design allows for forms to be served from one system and privately transferred to the Disciple.Tools system.
 
+---
+
 ## Documentation 
 
 1. [How to Create a Form](1.-How-to-Create-a-Form)
@@ -16,13 +18,9 @@ Add a lead form to any website and integrate those leads into the Disciple Tools
 1. [Defensive Tools for Robot Submissions](8.-Defensive-Tools-for-Robot-Submissions)
 1. [Field Types](9.-Field-Types)
 
+---
+
 ## Full Video Walk-through
 
 [![video](https://img.youtube.com/vi/lBOwgrOSUkU/maxresdefault.jpg)](https://www.youtube.com/watch?v=lBOwgrOSUkU)
-
-----
-
-## Basic Configurations of the Plugin
-
-![Webform Configurations](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-webform/master/webform-configurations.jpg)
 

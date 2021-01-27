@@ -9,9 +9,8 @@ Add a lead form to any website and integrate those leads into the Disciple Tools
 ## Documentation 
 
 1. [How to Create a Form](1.-How-to-Create-a-Form)
-1. [How to Embed a Form in a Website](2.-How-to-Embed-a-Form-in-a-Website)
-1. [How to Build a Simple Form](3.-How-to-Build-a-Simple-Form)
-1. [Advanced Form Features](4.-Advanced-Form-Features)
+1. [How to Build a Simple Form](1.-How-to-Build-a-Simple-Form)
+1. [Advanced Form Features](3.-Advanced-Form-Features)
 1. [How to Change Styles](5.-How-to-Change-Styles)
 1. [How to Add Localization of Other Languages](6.-How-to-Add-Localization-of-Other-Languages)
 1. [How to Setup a Remote Webform](7.-How-to-Setup-a-Remote-Webform)

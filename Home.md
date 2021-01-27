@@ -16,7 +16,7 @@ Add a lead form to any website and integrate those leads into the Disciple Tools
 1. [Defensive Tools for Robot Submissions](8.-Defensive-Tools-for-Robot-Submissions)
 1. [Field Types](9.-Field-Types)
 
-## Video Walkthrough
+## Full Video Walk-through
 
 [![video](https://img.youtube.com/vi/lBOwgrOSUkU/maxresdefault.jpg)](https://www.youtube.com/watch?v=lBOwgrOSUkU)
 

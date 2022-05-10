@@ -12,11 +12,11 @@ Add a lead form to any website and integrate those leads into the Disciple Tools
 1. [How to Build a Simple Form](1.-How-to-Build-a-Simple-Form)
 1. [Displaying the Form](2.-Displaying-the-Form)
 1. [Advanced Form Features](Advanced-Form-Features)
-1. [How to Change Styles](5.-How-to-Change-Styles)
-1. [How to Add Localization of Other Languages](6.-How-to-Add-Localization-of-Other-Languages)
-1. [How to Setup a Remote Webform](7.-How-to-Setup-a-Remote-Webform)
-1. [Defensive Tools for Robot Submissions](8.-Defensive-Tools-for-Robot-Submissions)
-1. [Field Types](9.-Field-Types)
+1. Todo: [How to Change Styles](How-to-Change-Styles)
+1. Todo: [How to Add Localization of Other Languages](How-to-Add-Localization-of-Other-Languages)
+1. [How to Setup a Remote Webform](How-to-Setup-a-Remote-Webform)
+1. [Defensive Tools for Robot Submissions](Defensive-Tools-for-Robot-Submissions)
+1. [Field Types](Field-Types)
 
 ---
 
